@@ -738,7 +738,7 @@
       "readwrite": "RW",
       "default": 0,
       "tags": ["STREAM"],
-      "description": "The number of scans to run before automatically stopping (stream-burst). 0 = run continuously. Limit for STREAM_NUM_SCANS is 2^32-1, but if the host is not reading data as fast as it is acquired you also need to consider STREAM_BUFFER_SIZE_BYTES."
+      "description": "The number of scans to run before automatically stopping (stream-burst). 0 = run continuously. Limit for STREAM_NUM_SCANS is 2^32-1, but if the host is not reading data as fast as it is acquired you also need to consider STREAM_BUFFER_SIZE_BYTES. Only valid data will be counted. If stream goes into auto-recover additional samples will be returned."
     },
     {
       "address": 4022,
@@ -9339,6 +9339,7 @@
     "2025.12.08.B   Fixed a data type error.", 
     "2025.12.09.A   Added Stream ScanRate actual.",
     "2026.12.14.A   Changed STREAM_RESOLUTION_INDEX_ACTUAL from write only to read only, added T8 min firmware as 1.0028",
+    "2026.12.18.A   Added detail to STREAM_NUM_SCANS to explain how auto-recover affects the count."
     "See https://github.com/labjack/ljm_constants for further comments.",
     "End Of Comments"
   ]
