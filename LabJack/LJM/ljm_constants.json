@@ -1083,7 +1083,7 @@
         {
           "device": "T7",
           "fwmin": 1.0331
-        }
+        },
         {
           "device": "T8",
           "fwmin": 1.0028
@@ -9339,7 +9339,7 @@
     "2025.12.08.B   Fixed a data type error.", 
     "2025.12.09.A   Added Stream ScanRate actual.",
     "2026.12.14.A   Changed STREAM_RESOLUTION_INDEX_ACTUAL from write only to read only, added T8 min firmware as 1.0028",
-    "2026.12.18.A   Added detail to STREAM_NUM_SCANS to explain how auto-recover affects the count."
+    "2026.12.18.A   Added detail to STREAM_NUM_SCANS to explain how auto-recover affects the count.",
     "See https://github.com/labjack/ljm_constants for further comments.",
     "End Of Comments"
   ]
